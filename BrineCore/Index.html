@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydropunk Basic</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top left, #021026, #001427);
+      color: #e0f7fa;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(0, 30, 50, 0.6);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #00e5ff;
+      text-shadow: 0 0 10px #00e5ff;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    .logo svg {
+      width: 40px;
+      height: 40px;
+      margin-right: 0.5rem;
+      fill: #00e5ff;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      color: #80deea;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00e5ff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 6rem 2rem;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      background: linear-gradient(to right, #00e5ff, #80deea);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #b2ebf2;
+      margin-top: 1rem;
+    }
+
+    .wave {
+      position: relative;
+      width: 100%;
+      height: 150px;
+      margin-top: -5px;
+      overflow: hidden;
+    }
+
+    .wave svg {
+      position: absolute;
+      width: 200%;
+      height: 100%;
+      animation: waveAnim 8s linear infinite;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #00e5ff, 0 0 10px #00e5ff; }
+      to { text-shadow: 0 0 20px #00e5ff, 0 0 30px #00e5ff; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes waveAnim {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #80deea;
+      background: rgba(0, 30, 50, 0.6);
+      border-top: 1px solid rgba(0, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M12 2C8 10 8 14 12 22C16 14 16 10 12 2Z"/>
+      </svg>
+      HydroPunk
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to BrineCore</h1>
+    <p>Dive into fluid design and neon-inspired interfaces.</p>
+  </section>
+
+  <div class="wave">
+    <svg viewBox="0 0 1200 150" preserveAspectRatio="none">
+      <path d="M0,50 C300,150 900,0 1200,100 L1200,150 L0,150 Z" fill="rgba(0,229,255,0.2)"></path>
+    </svg>
+  </div>
+
+  <footer>
+    © 2025 Hydropunk. Made with neon & water.
+  </footer>
+</body>
+</html>
+
+
